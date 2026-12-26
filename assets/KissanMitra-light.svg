@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="KissanMitra Botanical Vein and Sensor Rings SVG">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="0" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="100%" stop-color="#EEF3FA"/>
+    </linearGradient>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#CBD5E1" fill-opacity="0.55"/>
+    </pattern>
+    <radialGradient id="haloLeaf-light" cx="600.0" cy="316.0" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#7C3AED" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="leafFill-light" x1="-100" y1="120" x2="100" y2="-130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="leafStroke-light" x1="-100" y1="120" x2="100" y2="-130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.88"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      @keyframes scanRing {
+        0%   { transform: scale(0.75); opacity: 0.65; }
+        100% { transform: scale(1.22); opacity: 0; }
+      }
+      .sensor-pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: scanRing 3.8s ease-out infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sensor-pulse { animation: none; opacity: 0.28; }
+      }
+    </style>
+  </defs>
+
+  <!-- Studio Canvas &amp; Drafting Dot Grid -->
+  <rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#bg-light)"/>
+  <rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#dots-light)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="618.5" rx="19.25" fill="none" stroke="#0F172A" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <circle cx="600.0" cy="316.0" r="220" fill="url(#haloLeaf-light)"/>
+  <circle cx="600.0" cy="316.0" r="72" fill="none" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.15"/>
+  <circle cx="600.0" cy="316.0" r="118" fill="none" stroke="#2563EB" stroke-opacity="0.38" stroke-width="1.15" stroke-dasharray="4 4"/>
+  <circle cx="600.0" cy="316.0" r="164" fill="none" stroke="#7C3AED" stroke-opacity="0.32" stroke-width="1.15" stroke-dasharray="2 5"/>
+  <circle cx="600.0" cy="316.0" r="206" fill="none" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1.15" stroke-dasharray="1 6"/>
+  <circle class="sensor-pulse" cx="600.0" cy="316.0" r="118" fill="none" stroke="#10B981" stroke-width="1.5"/>
+  <line x1="372.0" y1="316.0" x2="828.0" y2="316.0" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="0.9"/>
+  <line x1="600.0" y1="92.0" x2="600.0" y2="540.0" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="0.9"/>
+  <line x1="798.0" y1="316.0" x2="812.0" y2="316.0" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1"/>
+  <line x1="795.1" y1="368.3" x2="800.9" y2="369.8" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="774.9" y1="417.0" x2="780.1" y2="420.0" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="740.0" y1="456.0" x2="749.9" y2="465.9" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1"/>
+  <line x1="701.0" y1="490.9" x2="704.0" y2="496.1" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="652.3" y1="511.1" x2="653.8" y2="516.9" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="600.0" y1="514.0" x2="600.0" y2="528.0" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1"/>
+  <line x1="547.7" y1="511.1" x2="546.2" y2="516.9" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="499.0" y1="490.9" x2="496.0" y2="496.1" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="460.0" y1="456.0" x2="450.1" y2="465.9" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1"/>
+  <line x1="425.1" y1="417.0" x2="419.9" y2="420.0" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="404.9" y1="368.3" x2="399.1" y2="369.8" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="402.0" y1="316.0" x2="388.0" y2="316.0" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1"/>
+  <line x1="404.9" y1="263.7" x2="399.1" y2="262.2" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="425.1" y1="215.0" x2="419.9" y2="212.0" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="460.0" y1="176.0" x2="450.1" y2="166.1" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1"/>
+  <line x1="499.0" y1="141.1" x2="496.0" y2="135.9" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="547.7" y1="120.9" x2="546.2" y2="115.1" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="600.0" y1="118.0" x2="600.0" y2="104.0" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1"/>
+  <line x1="652.3" y1="120.9" x2="653.8" y2="115.1" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="701.0" y1="141.1" x2="704.0" y2="135.9" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="740.0" y1="176.0" x2="749.9" y2="166.1" stroke="#94A3B8" stroke-opacity="0.58" stroke-width="1"/>
+  <line x1="774.9" y1="215.0" x2="780.1" y2="212.0" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <line x1="795.1" y1="263.7" x2="800.9" y2="262.2" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1"/>
+  <g transform="translate(600.0, 316.0) rotate(28)">
+    <path d="M 0,136 C -92,82 -106,-28 0,-138 C 106,-28 92,82 0,136 Z" fill="url(#leafFill-light)" stroke="url(#leafStroke-light)" stroke-width="2.1"/>
+    <path d="M 0,170 L 0,-134" fill="none" stroke="#10B981" stroke-width="1.9" stroke-linecap="round"/>
+    <path d="M 0,92 Q -23.9,82 -46,56" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M 0,92 Q 23.9,82 46,56" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <circle cx="0" cy="92" r="2.2" fill="#10B981" stroke="#FFFFFF" stroke-width="0.9"/>
+    <path d="M 0,54 Q -34.3,44 -66,12" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M 0,54 Q 34.3,44 66,12" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <circle cx="0" cy="54" r="2.2" fill="#10B981" stroke="#FFFFFF" stroke-width="0.9"/>
+    <path d="M 0,14 Q -37.4,4 -72,-32" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M 0,14 Q 37.4,4 72,-32" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <circle cx="0" cy="14" r="2.2" fill="#10B981" stroke="#FFFFFF" stroke-width="0.9"/>
+    <path d="M 0,-28 Q -32.2,-38 -62,-70" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M 0,-28 Q 32.2,-38 62,-70" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <circle cx="0" cy="-28" r="2.2" fill="#10B981" stroke="#FFFFFF" stroke-width="0.9"/>
+    <path d="M 0,-68 Q -21.8,-78 -42,-100" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M 0,-68 Q 21.8,-78 42,-100" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <circle cx="0" cy="-68" r="2.2" fill="#10B981" stroke="#FFFFFF" stroke-width="0.9"/>
+    <path d="M 0,-102 Q -10.4,-112 -20,-120" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M 0,-102 Q 10.4,-112 20,-120" fill="none" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.25" stroke-linecap="round"/>
+    <circle cx="0" cy="-102" r="2.2" fill="#10B981" stroke="#FFFFFF" stroke-width="0.9"/>
+  </g>
+  <circle cx="484.0" cy="200.0" r="7" fill="#10B981" fill-opacity="0.20"/>
+  <circle cx="484.0" cy="200.0" r="3.8" fill="#10B981" stroke="#FFFFFF" stroke-width="1.4"/>
+  <polyline points="484.0,200.0 438.0,184.0 422.0,184.0" fill="none" stroke="#059669" stroke-width="1.05" stroke-opacity="0.72"/>
+  <text x="414.0" y="182.0" text-anchor="end" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#059669">NDVI · 0.82</text>
+  <text x="414.0" y="197.0" text-anchor="end" class="mono" font-size="10" fill="#64748B">chlorophyll index</text>
+  <circle cx="746.0" cy="238.0" r="7" fill="#2563EB" fill-opacity="0.20"/>
+  <circle cx="746.0" cy="238.0" r="3.8" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.4"/>
+  <polyline points="746.0,238.0 796.0,226.0 812.0,226.0" fill="none" stroke="#1D4ED8" stroke-width="1.05" stroke-opacity="0.72"/>
+  <text x="820.0" y="224.0" text-anchor="start" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#1D4ED8">PH · 6.5</text>
+  <text x="820.0" y="239.0" text-anchor="start" class="mono" font-size="10" fill="#64748B">balanced soil acidity</text>
+  <circle cx="724.0" cy="428.0" r="7" fill="#7C3AED" fill-opacity="0.20"/>
+  <circle cx="724.0" cy="428.0" r="3.8" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.4"/>
+  <polyline points="724.0,428.0 776.0,440.0 792.0,440.0" fill="none" stroke="#6D28D9" stroke-width="1.05" stroke-opacity="0.72"/>
+  <text x="800.0" y="438.0" text-anchor="start" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#6D28D9">H₂O · 38%</text>
+  <text x="800.0" y="453.0" text-anchor="start" class="mono" font-size="10" fill="#64748B">canopy moisture</text>
+  <circle cx="454.0" cy="402.0" r="7" fill="#F59E0B" fill-opacity="0.20"/>
+  <circle cx="454.0" cy="402.0" r="3.8" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.4"/>
+  <polyline points="454.0,402.0 402.0,414.0 386.0,414.0" fill="none" stroke="#D97706" stroke-width="1.05" stroke-opacity="0.72"/>
+  <text x="378.0" y="412.0" text-anchor="end" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#D97706">N-P-K</text>
+  <text x="378.0" y="427.0" text-anchor="end" class="mono" font-size="10" fill="#64748B">nutrient signature</text>
+
+  <!-- Top Editorial Plate Header -->
+  <g transform="translate(36, 38)">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="600" letter-spacing="0.16em" fill="#64748B">FIG. 42 — PAPER &amp; PRISM</text>
+    <text x="0" y="24" class="sans" font-size="20" font-weight="700" letter-spacing="-0.02em" fill="#0F172A">Botanical Vein &amp; Sensor Resonance</text>
+    <text x="0" y="42" class="mono" font-size="11" fill="#475569">organic leaf venation ∩ spectral field advisory</text>
+  </g>
+
+  <!-- Top-Right Telemetry Spec -->
+  <g transform="translate(1164, 42)" text-anchor="end">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#64748B">AGRI-AI &apos;NDVI &apos;SPECTRAL-SENSE</text>
+    <text x="0" y="18" class="mono" font-size="11" fill="#475569">NDVI = <tspan fill="#059669" font-weight="700">0.82</tspan>  ·  pH = <tspan fill="#1D4ED8" font-weight="700">6.5</tspan>  ·  rings = 4</text>
+  </g>
+
+  <!-- Bottom Margin Legend -->
+  <g transform="translate(36, 592)" class="mono" font-size="10" fill="#475569">
+    <circle cx="5" cy="-3.5" r="4" fill="#10B981"/>
+    <text x="15" y="0">Botanical Vein</text>
+    <line x1="126" y1="-3.5" x2="146" y2="-3.5" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <text x="154" y="0">Sensor Ring</text>
+    <circle cx="252" cy="-3.5" r="4" fill="#7C3AED"/>
+    <text x="262" y="0">Spectral Node</text>
+    <circle cx="372" cy="-3.5" r="4" fill="#F59E0B"/>
+    <text x="382" y="0">Advisory Signal</text>
+  </g>
+
+  <!-- Bottom-Right Watermark -->
+  <text x="1164" y="592" text-anchor="end" class="mono" font-size="10" letter-spacing="0.06em" fill="#64748B">github.com/mahinigam/KissanMitra</text>
+</svg>

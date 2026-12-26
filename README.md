@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/KissanMitra-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/KissanMitra-light.svg" />
+      <img alt="KissanMitra — adaptive editorial SVG plate" src="./assets/KissanMitra-light.svg" width="100%" />
+    </picture>
+</p>
+
 Project Description: Kisaan Mitra
 
 Purpose: Kisaan Mitra is an e-commerce platform tailored exclusively for farmers, enabling them to list and sell their produce directly to consumers. The goal is to empower farmers by providing them with direct access to the market, bypassing middlemen and ensuring fair prices for their goods. Additionally, the platform will offer features to connect farmers with cold storage facilities and transportation services, optimizing the supply chain and reducing post-harvest losses.
